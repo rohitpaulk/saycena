@@ -1,11 +1,5 @@
-# saycena
+<h1 align="center">saycena</h1>
 
-**AND HIS NAME IS…** Give your terminal the John Cena prank-call treatment.
+<p align="center"><strong>AND HIS NAME IS…</strong> Give your terminal the John Cena prank-call treatment.</p>
 
-[![Watch the DEPLOYED!!! demo](docs/promo.jpg)](docs/promo.mp4)
-
-[Download for macOS](https://github.com/rohitpaulk/saycena/raw/refs/heads/main/downloads/saycena-macos.zip), unzip, and run:
-
-```sh
-./saycena 'DEPLOYED!!!'
-```
+<p align="center"><a href="docs/promo.mp4">See demo</a> ⋅ <a href="https://github.com/rohitpaulk/saycena/raw/refs/heads/main/downloads/saycena-macos.zip">Try it</a></p>
